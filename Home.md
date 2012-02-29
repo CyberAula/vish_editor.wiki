@@ -1,1 +1,1 @@
-Welcome to the vish_editor wiki!
+* [[Excursion-example-in-JSON]]
