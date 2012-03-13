@@ -1,5 +1,6 @@
 ```javascript
 var samples = {
+                'id'            :  '1',
                 'title'         :  'Nanoyou',
                 'description'   :  'This excursion is about nanotechnology',
                 'author'        :  'Enrique Barra',
