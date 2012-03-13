@@ -1,20 +1,28 @@
 ```javascript
-var samples = [
+var samples = {
+                'title'         :  'Nanoyou',
+                'description'   :  'This excursion is about nanotechnology',
+                'author'        :  'Enrique Barra',
+                'slides'        : [
 		{
-			'id'       :'vish1',
-			'template' :'t1',
+			'id'       : 'vish1',
+                        'author'   : 'John Doe',
+			'template' : 't1',
 			'elements':[
 				{
+                                        'id'     : '315',
 					'type'   : 'text',
 					'areaid' : 'header',
 					'body'   : 'Ejemplo de flora'
 				},
 				{
+                                        'id'     : '316',
 					'type'   : 'text',
 					'areaid' : 'left',
 					'body'   : '<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas orci nisl, euismod a posuere ac, commodo quis ipsum. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Donec sollicitudin risus laoreet velit dapibus bibendum. Nullam cursus sollicitudin hendrerit. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nunc ullamcorper tempor bibendum. Morbi gravida pretium leo, vitae scelerisque quam mattis eu. Sed hendrerit molestie magna, sit amet porttitor nulla facilisis in. Donec vel massa mauris, sit amet condimentum lacus.</p>'
 				},
 				{
+                                        'id'     : '317',
 					'type'   : 'image',
 					'areaid' : 'right',
 					'body'   : 'http://www.asturtalla.com/arbol.jpg'		
@@ -26,11 +34,13 @@ var samples = [
 			'template' :'t2',
 			'elements':[
 				{
+                                        'id'     : '318',
 					'type'   : 'text',
 					'areaid' : 'header',
 					'body'   : 'Ejemplo de fauna...'
 				},
 				{
+                                        'id'     : '319',
 					'type'   : 'image',
 					'areaid' : 'center',
 					'body'   : 'http://www.absoluthuelva.com/wp-content/uploads/2009/03/donana.jpg'		
@@ -42,16 +52,19 @@ var samples = [
 			'template' :'t1',
 			'elements':[
 				{
+                                        'id'     : '320',
 					'type'   : 'text',
 					'areaid' : 'header',
 					'body'   : 'Sensores'
 				},
 				{
+                                        'id'     : '321',
 					'type'   : 'text',
 					'areaid' : 'left',
 					'body'   : '<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas orci nisl, euismod a posuere ac, commodo quis ipsum. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Donec sollicitudin risus laoreet velit dapibus bibendum. Nullam cursus sollicitudin hendrerit. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Nunc ullamcorper tempor bibendum. Morbi gravida pretium leo, vitae scelerisque quam mattis eu. Sed hendrerit molestie magna, sit amet porttitor nulla facilisis in. Donec vel massa mauris, sit amet condimentum lacus.</p>'
 				},
 				{
+                                        'id'     : '322',
 					'type'   : 'image',
 					'areaid' : 'right',
 					'body'   : 'http://www.satec.es/es-ES/NuestraActividad/CasosdeExito/PublishingImages/IMG%20Do%C3%B1ana/do%C3%B1ana_fig2.png'		
@@ -63,11 +76,13 @@ var samples = [
 			'template' :'t2',
 			'elements':[
 				{
+                                        'id'     : '333',
 					'type'   : 'text',
 					'areaid' : 'header',
 					'body'   : 'Puesta de sol...'
 				},
 				{
+                                        'id'     : '345',
 					'type'   : 'image',
 					'areaid' : 'left',
 					'body'   : 'http://www.viajes.okviajar.es/wp-content/uploads/2010/11/parque-donana.jpg'		
@@ -79,11 +94,13 @@ var samples = [
 			'template' :'t2',
 			'elements':[
 				{
+                                        'id'     : '345',
 					'type'   : 'text',
 					'areaid' : 'header',
 					'body'   : 'Experimento virtual1'
 				},
 				{
+                                        'id'     : '365',
 					'type'   : 'swf',
 					'areaid' : 'left',
 					'body'   : 'swf/virtualexperiment_1.swf'		
@@ -95,11 +112,13 @@ var samples = [
 			'template' :'t2',
 			'elements':[
 				{
+                                        'id'     : '375',
 					'type'   : 'text',
 					'areaid' : 'header',
 					'body'   : 'Experimento virtual2'
 				},
 				{
+                                        'id'     : '395',
 					'type'    : 'applet',
 					'areaid'  : 'left',
 					'archive' : 'Wave.class', //archive param of the applet
@@ -115,11 +134,13 @@ var samples = [
 			'template' :'t2',
 			'elements':[
 				{
+                                        'id'     : '5315',
 					'type'   : 'text',
 					'areaid' : 'header',
 					'body'   : 'Experimento virtual3'
 				},
 				{
+                                        'id'     : '6315',
 					'type'    : 'applet',
 					'areaid'  : 'left',
 					'archive' : 'applets/Clock.class', //archive param of the applet
@@ -135,6 +156,7 @@ var samples = [
 			'template' :'t2',
 			'elements':[
 				{
+                                        'id'     : '7315',
 					'type'        : 'flashcard',
 					'areaid'      : 'center',
 					'canvasid'    : 'myCanvas',
@@ -148,6 +170,7 @@ var samples = [
 			'template' :'t2',
 			'elements':[				
 				{
+                                        'id'     : '8315',
 					'type'        : 'flashcard',
 					'areaid'      : 'center',
 					'canvasid'    : 'myCanvas2',
@@ -161,6 +184,7 @@ var samples = [
 			'template' :'t2',
 			'elements':[
 				{
+                                        'id'     : '9315',
 					'type'     : 'openquestion',
 					'areaid'   : 'header',
 					'body'     : 'Do you like this slide?',
@@ -173,6 +197,7 @@ var samples = [
 			'template' :'t2',
 			'elements':[
 				{
+                                        'id'     : '3215',
 					'type'     : 'mcquestion',
 					'areaid'   : 'header',
 					'body'     : 'Do you like this slide?',
@@ -185,7 +210,28 @@ var samples = [
 					'rightanswer' : 0
 				}
 			]
-		}
-		
+		},
+{
+			'id'       :'vish12',
+			'template' :'t2',
+			'elements':[
+				{
+                                        'id'     : '13215',
+					'type'   : 'text',
+					'areaid' : 'header',
+					'body'   : 'Sublime HTML5 video!'
+				},       
+				{
+                                        'id'     : '23215',
+					'type'   : 'video',
+					'areaid' : 'center',
+					'controls' : true,
+					'autoplay' : false,
+					'loop' : false,
+					'poster' : "http://d1p69vb2iuddhr.cloudfront.net/assets/www/demo/midnight_sun_800-e460322294501e1d5db9ab3859dd859a.jpg",
+					'sources': '[{ "mimetype": "video/webm", "src": "http://media.jilion.com/videos/demo/midnight_sun_sv1_720p.webm"},{"mimetype": "video/mp4","src": "http://media.jilion.com/videos/demo/midnight_sun_sv1_360p.mp4"}]'
+				}
+			]
+		}		
 		];
 ```
