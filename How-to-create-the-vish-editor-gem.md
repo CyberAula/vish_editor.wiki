@@ -27,6 +27,7 @@ git commit -am "version bump"
 ```
 
 Finally you have to enter the rails directory and execute the command:
+
 ```bash
 rake vish_editor:release
 ```
