@@ -80,12 +80,7 @@ cd vish_editor/
 sudo npm install forever -g
 ```
 
-Start application with forever...
-```bash
-cd vish_editor/
-sudo npm install forever -g
-```
-  
+Start application with forever... 
 
 ```bash
 forever start app.js 
