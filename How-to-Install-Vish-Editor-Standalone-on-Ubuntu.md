@@ -56,6 +56,7 @@ Remember to fill all configuration values.
 ```bash
 mkdir data
 ```
+  
 
 ##Run Vish Editor
 
@@ -68,8 +69,8 @@ Init Node.js web server
 ```bash
 node app.js  
 ```
+  
 
-
-### Deployment
-
+## Deployment
+  
 Coming soon...
