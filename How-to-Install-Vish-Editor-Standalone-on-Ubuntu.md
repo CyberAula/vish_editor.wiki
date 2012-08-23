@@ -93,7 +93,7 @@ Start application with forever...
 forever start app.js 
 info:    Forever processing file: app.js
 
-/var/www/vish_editor$ forever list
+forever list
 info:    Forever processes running
 data:        uid   command              script   forever  pid   logfile   uptime      
 data:    [0] atUK  /usr/local/bin/node  app.js   8201     8203  *.log     0:0:0:2.846 
