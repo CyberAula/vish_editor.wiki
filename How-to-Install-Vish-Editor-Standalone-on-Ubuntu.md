@@ -22,21 +22,22 @@ v0.8.1
 sudo apt-get install mongodb
 ```
 
-Finally check if Node.js is successfully installed.
+Finally check if Mongodb is successfully installed.
 
 ```bash
 mongo --version
 MongoDB shell version: 1.2.2
 ```
+  
 
 ### Setting up Vish Editor
 
-##Clone Vish Editor repository:
+#Clone Vish Editor repository:
 ```bash
 git clone git@github.com:ging/vish_editor.git
 ```
 
-##Install Node.js modules:
+#Install Node.js modules:
 ```bash
 npm install
 ```
@@ -51,7 +52,7 @@ cp public/vishEditor/configuration/configuration_example.js public/vishEditor/co
 
 Remember to fill all configuration values.  
 
-##Create folders  
+#Create folders  
 ```bash
 mkdir data
 ```
