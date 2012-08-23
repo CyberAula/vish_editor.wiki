@@ -1,5 +1,5 @@
 ### Install Node.js
-To work with Vish Editor Standalone you need Node.js v0.8 or higher.
+To work with Vish Editor Standalone you will need Node.js v0.8 or higher.
 
 ```bash
 git clone https://github.com/joyent/node
