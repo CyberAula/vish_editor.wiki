@@ -73,4 +73,29 @@ node app.js
 
 ## Deployment
   
+Install forever as global module.
+
+```bash
+cd vish_editor/
+sudo npm install forever -g
+```
+
+Start application with forever...
+```bash
+cd vish_editor/
+sudo npm install forever -g
+```
+  
+
+```bash
+forever start app.js 
+info:    Forever processing file: app.js
+
+/var/www/vish_editor$ forever list
+info:    Forever processes running
+data:        uid   command              script   forever  pid   logfile   uptime      
+data:    [0] atUK  /usr/local/bin/node  app.js   8201     8203  *.log     0:0:0:2.846 
+```
+  
+
 Coming soon...
