@@ -79,6 +79,13 @@ Install forever as global module.
 cd vish_editor/
 sudo npm install forever -g
 ```
+  
+
+Start database server
+```bash
+mongod --dbpath ./data/
+```
+  
 
 Start application with forever... 
 
