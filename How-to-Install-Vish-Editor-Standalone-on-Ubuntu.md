@@ -57,7 +57,7 @@ Remember to fill all configuration values.
 mkdir data
 ```
 
-###Run Vish Editor
+##Run Vish Editor
 
 Init database server
 ```bash
