@@ -1,4 +1,4 @@
+# &nbsp;
+### Schema   
 
-# Schema
-
-[[/images/VishEditorMessengerSchema.png]] 
+[[/images/VishEditorMessengerSchema.jpg]] 
