@@ -1,3 +1,2 @@
-* [[How to Install Vish Editor Standalone on Ubuntu]]
-* [[Functionality]]
-* [[Vish Editor Messenger]]
+* [[Getting started with Vish Editor]]
+* [[How to Install Vish Editor Standalone on Ubuntu]]  
