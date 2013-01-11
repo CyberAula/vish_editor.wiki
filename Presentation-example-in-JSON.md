@@ -137,9 +137,9 @@ var samples = {
 					"id":"article5_zone1",
 					"type":"object",
 					"areaid":"center",
-					"body":"<iframe src=\\"http://en.wikipedia.org/wiki/ 
-                                                 Do%C3%B1ana_National_Park\\" 
-                                                 id=\\"resizableunicID2\\" class=\\"t10_object\\"></iframe>",
+					"body":"<iframe src=\\"http://en.wikipedia.org\\"       
+                                                 id=\\"resizableunicID2\\" class=\\"t10_object\\">
+                                                 </iframe>",
 					"style":"position: relative; width:100%; height:100%; top:0%;
                                                  left:0%;"
 				}
