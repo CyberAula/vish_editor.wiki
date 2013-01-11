@@ -90,8 +90,8 @@ var samples = {
 					"id":"article3_zone2",
 					"type":"object",
 					"areaid":"left",
-					"body":"<iframe src=\"http://www.youtube.com/embed/8t29CZcGAbs\"
-                                                id=\"resizableunicID9\" class=\"t3_object\"></iframe>",
+					"body":"<iframe src=\\"http://www.youtube.com/embed/8t29CZcGAbs\\"
+                                                id=\\"resizableunicID9\\" class=\\"t3_object\\"></iframe>",
                                         "style":"position: relative; width:85.81661891117479%; 
                                                  height:100%; top:0.22%; left:6.45%;"
 				}
@@ -137,9 +137,9 @@ var samples = {
 					"id":"article5_zone1",
 					"type":"object",
 					"areaid":"center",
-					"body":"<iframe src=\"http://en.wikipedia.org/wiki/ 
-                                                 Do%C3%B1ana_National_Park\" 
-                                                 id=\"resizableunicID15\" class=\"t10_object\"></iframe>",
+					"body":"<iframe src=\\"http://en.wikipedia.org/wiki/ 
+                                                 Do%C3%B1ana_National_Park\\" 
+                                                 id=\\"resizableunicID15\\" class=\\"t10_object\\"></iframe>",
 					"style":"position: relative; width:100%; height:100%; top:0%;
                                                  left:0%;"
 				}
