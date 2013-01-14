@@ -31,6 +31,6 @@ In this document, we collect and explain some of the elements that can be includ
 	"areaid":"left",
 	"poster":"https://raw.github.com/ging/vish_editor/master/public/vishEditor/images/example_poster_image.jpg",
 	"style":"position: relative; width:100%; height:100%; top:-3.125%; left:0.14%;",
-	"sources":"[{ \\"type\": \\"video/webm\\", \\"src\\": \\"http://vishub.org/videos/325.webm\\"},{ \\"type\\": \\"video/mp4\\", \\"src\\": \\"http://vishub.org/videos/325.mp4\\"}]"
+	"sources":"[{ \\"type\\": \\"video/webm\\", \\"src\\": \\"http://vishub.org/videos/325.webm\\"},{ \\"type\\": \\"video/mp4\\", \\"src\\": \\"http://vishub.org/videos/325.mp4\\"}]"
 }
 ```
