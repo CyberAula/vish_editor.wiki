@@ -79,5 +79,5 @@ The following JSON represents an iframe of the Wikipedia (http://en.wikipedia.or
 }
 ```
 As we explain before, a Youtube video can be defined as a generic object.  
-In this case, Vish Editor recognizes that the content to be embeded is a Youtube video and it will be use the Youtube API instead of a generic iframe in order to provides a better integration.  
+In this case, Vish Editor recognizes that the content to be embeded is a Youtube video and it will be use the Youtube API to embed the video instead of a generic iframe in order to provides a better integration.  
 There are diverse url patterns to reference a Youtube video, any of them can be use to define the video in the JSON definition.  
