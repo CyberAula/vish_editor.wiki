@@ -3,7 +3,7 @@ var basic_samples = {
 	//LO metadata
 	"id":"1",
 	"title":"Welcome to Vish Editor",
-	"description":"An example of Vish Editor presentation definition.",
+	"description":"An definition example of a Vish Editor presentation",
 	"author":"Vish Editor Team",
 	"language":"en",
 	"avatar":"http://localhost/vishEditor/images/excursion_thumbnails/excursion-00.png",
@@ -11,8 +11,8 @@ var basic_samples = {
 	//Pedagogical metadata
 	"age_range":"5 - 20",
 	"subject":["Science"],
-	"educational_objectives":"Know about Vish Editor",
-	"adquired_competencies":"Basic knowledge about Vish Editor Presentation definitions",
+	"educational_objectives":"Learn about Vish Editor",
+	"adquired_competencies":"Basic knowledge about the definitions of Vish Editor presentations",
 	//Vish Editor metadata
 	"VEVersion":"0.2",
 	"type":"presentation",
@@ -44,7 +44,7 @@ var basic_samples = {
 						"id":"article2_zone2",
 						"type":"text",
 						"areaid":"left",
-						"body":"This is a basic example presentation"
+						"body":"This is a basic presentation example"
 				},{
 					"id":"article2_zone3",
 					"type":"image",
