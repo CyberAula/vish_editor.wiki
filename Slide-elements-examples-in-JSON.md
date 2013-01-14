@@ -102,8 +102,8 @@ Another example of how generic objects can be use to insert a flash file.
 	"id":"article1_zone1",
 	"type":"snapshot",
 	"areaid":"left",
-	"body":"<iframe src=\"http://en.wikipedia.org\" id=\"resizableunicID10\"
-                class=\"snapshot_content\" scrolling=\"no\" wmode=\"opaque\"></iframe>",
+	"body":"<iframe src=\\"http://en.wikipedia.org\\" id=\\"resizableunicID10\\"
+                class=\\"snapshot_content\\" scrolling=\\"no\\" wmode=\\"opaque\\"></iframe>",
 	"style":"position: relative; width:83.4%; height:83.3%; top:5.5%; left:4.7%;",
 	"scrollTop":"1482",
 	"scrollLeft":"202"
