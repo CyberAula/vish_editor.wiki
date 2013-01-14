@@ -50,7 +50,12 @@ var fc_sample = {
 							"id":"article4_article1_zone1",
 							"type":"object",
 							"areaid":"left",
-							"body":"<iframe src=\\"http://www.youtube.com/embed/P4boyXQuUIw?wmode=opaque\\" frameborder=\\"0\\" id=\\"resizableunicID3\\" class=\\"t2_object\\" wmode=\\"opaque\\"></iframe>",
+							"body":
+                                         "<iframe 
+                                          src=\\"http://www.youtube.com/embed/P4boyXQuUIw?wmode=opaque\\" 
+                                          frameborder=\\"0\\" id=\\"resizableunicID3\\" 
+                                          class=\\"t2_object\\" wmode=\\"opaque\\">
+                                          </iframe>",
 							"style":"position: relative; width:100%; 
                                                                  height:98.7%; top:0%; left:0%;"
 						}
@@ -98,8 +103,11 @@ var fc_sample = {
 							"id":"article4_article4_zone1",
 							"type":"object",
 							"areaid":"center",
-							"body":"<iframe 
-src=\\"http://en.wikipedia.org/wiki/Curiosity_rover?wmode=transparent\\" id=\\"resizableunicID6\\" class=\\"t10_object\\" wmode=\\"opaque\\"></iframe>",
+							"body":
+                                  "<iframe 
+                                  src=\\"http://en.wikipedia.org/wiki/Curiosity_rover?wmode=transparent\\"  
+                                  id=\\"resizableunicID6\\" class=\\"t10_object\\" wmode=\\"opaque\\">
+                                  </iframe>",
                                                         "style":"position: relative; width:100%; 
                                                                  height:100%; top:0%; left:0%;"
 						}
