@@ -6,7 +6,7 @@ var fc_sample = {
 	"VEVersion":"0.2",
 	"type":"flashcard",
 	"title":"Curiosity Flashcard",
-	"description":"A Flashcard about \"Curiosity\", the car-sized robotic rover exploring Gale Crater on Mars.",
+	"description":"A Flashcard about \\"Curiosity\\", the car-sized robotic rover exploring Gale Crater on Mars.",
 	"avatar":"http://vishub.org/pictures/311.jpg",
 	"tags":["Science","Space","Mars"],
 	"age_range":"12 - 30",
