@@ -1,5 +1,5 @@
 ```javascript
-var doc_sample = {
+var samples = {
 	//LO metadata
 	"id":"1",
 	"title":"Welcome to Vish Editor",
