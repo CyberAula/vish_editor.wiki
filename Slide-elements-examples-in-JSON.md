@@ -82,9 +82,8 @@ As we explain before, a Youtube video can be defined as a generic object.
 In this case, Vish Editor recognizes that the content to be embeded is a Youtube video and it will be use the Youtube API to embed the video instead of a generic iframe in order to provides a better integration.  
 There are diverse url patterns to reference a Youtube video, any of them can be use to define the video in the JSON definition.  
 
-
 ### Flash file  
-Another example of how generic objects can be use to insert a flash file.  
+Another example of how generic objects can be use to insert a flash file.
 ```javascript
 {
 	'id'     : 'article1_zone1',
@@ -93,4 +92,4 @@ Another example of how generic objects can be use to insert a flash file.
 	'body'   : '<embed width="99%" height="99%" src="contents/swf/virtualexperiment_1.swf" 
                     type="application/x-shockwave-flash"></embed>'
 }
-```  
+``` 
