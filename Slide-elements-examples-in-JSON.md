@@ -50,3 +50,17 @@ Noticed that the sources field is defined as another JSON object with the follow
 }
 ```
 
+### Generic Object 
+Any embeddable content defined by its URL can be included with the "object" type. 
+In order to provides a better integration, ViSH Editor automatically recognizes and gives special treatment to some contents like Youtube videos, PDF documents or flash files.  
+If a content can't be recognize, it will be embeded as an iframe.  
+```javascript
+{
+	"id":"article5_zone1",
+	"type":"object",
+	"areaid":"center",
+	"body":"<iframe src=\"http://en.wikipedia.org?wmode=transparent\" 
+                 id=\"resizableunicID7\" class=\"t10_object\" wmode=\"transparent\"></iframe>",
+	"style":"position: relative; width:100%; height:100%; top:0%; left:0%;"
+}
+```
