@@ -35,7 +35,7 @@ In this document, we collect and explain some of the elements that can be includ
                     { \\"type\\": \\"video/mp4\\", \\"src\\": \\"http://vishub.org/videos/325.mp4\\"}]"
 }
 ```
-Sources its defined as another JSON object with the following structure:  
+Sources is defined as another JSON object with the following structure:  
 ```javascript
 {
 [
