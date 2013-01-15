@@ -33,9 +33,10 @@ The **type attribute** defines the type of the element in order to allow Vish Ed
 
 One or more examples of each of them are explained in this document.   
 
-Finally, the **areaid attribute** defines the area of the template which will contains the element.  
-Notice that the zone id param, which also uniquely identifies a zone in a slide, is unrelated with the position of the zone in the template while the area id attribute stablish a link between an element (and hace the zone which contains it) and the template area that will contain it.  
-So, if we want to access to a specific location in a slide we must use the areaid attribute, but if we want to access a specific zone or element we must use the zoneId param.  
+Finally, the **areaid attribute** defines the area of the template which will contains the zone and hence the element.
+Notice that the zone id param indicated in "zoneY", which also uniquely identifies a zone in a slide, is unrelated with the position of the zone in the template while the area id attribute stablish a link between an element (and hence the zone which contains it) and the area of the template that will contains the element.  
+So, if we want to access to a specific area in a slide we must use the areaid attribute, but if we want to access a specific zone or element we must use the zoneId param.  
+Also, we can know the area where a element is contained by reading the areaid attribute.  
 Diverse possible values are allowed in function of the template: "header", "subheader", "left", "center", "right", etc.  
 
 The rest of the fields needed to define a slide element depends of the type attribute.   
