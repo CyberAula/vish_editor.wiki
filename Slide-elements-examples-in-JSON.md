@@ -2,6 +2,14 @@ A basic example of a Vish Editor presentation can be found [here](https://github
 However, there is a great diversity of contents that can be inserted in a presentation, each of which has its own definition in JSON.
 In this document, we collect and explain some of the elements that can be included in a slide.  
 
+### Basic considerations  
+**A Vish Editor presentation is defined by a set of slides and metadata**.  
+There are different types of slides, each of them has its own definition.  
+The most basic slide is the standard slide.    
+**A standard slide is defined by an identifier, a template and a set of zones, each of them contains only one element**.  
+A zone an its contained element are uniquely related, hence we can refers both the element or the zone which contains it.  
+The other types of slide (Flashcard, Virtual Tour) consists in a set of particular attributes and a set of standard slides, referred as subslides.  
+
 ### Generic element  
 Any slide element has the following mandatory fields:
 ```javascript
