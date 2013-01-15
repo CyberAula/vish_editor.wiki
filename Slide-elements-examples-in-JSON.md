@@ -22,9 +22,11 @@ The **type param** defines the type of the element in order to allow Vish Editor
 * video (for HTML5 videos)  
 * object
 * snapshot  
-One or more examples of each of them are explained in this document.  
-Finally, the **areaid param** defines the area of the template which will contains the element. 
-Some possible values are allows in function of the template: "header", "subheader", "left", "center", "right", etc.  
+
+One or more examples of each of them are explained in this document.   
+
+Finally, the **areaid param** defines the area of the template which will contains the element.  
+Diverse possible values are allowed in function of the template: "header", "subheader", "left", "center", "right", etc.  
 
 ### Text  
 ```javascript
