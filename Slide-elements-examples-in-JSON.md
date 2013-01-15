@@ -27,6 +27,7 @@ One or more examples of each of them are explained in this document.
 
 Finally, the **areaid attribute** defines the area of the template which will contains the element.  
 Diverse possible values are allowed in function of the template: "header", "subheader", "left", "center", "right", etc.  
+
 The rest of the fields needed to define a slide elements depends of the type attribute. 
 Examples of each of the different elements that can be used in a slide of a Vish Editor presentation are presented below.  
 
