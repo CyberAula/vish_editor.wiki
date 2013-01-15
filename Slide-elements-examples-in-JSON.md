@@ -20,7 +20,7 @@ Any slide element has the following mandatory fields:
         [...]
 }
 ```
-The **id attribute** identifies the element in the slide following the convention "articleX_zoneY" where X is the article id and Y is the zone number which identifies the zone (and hence the element) inside the slide.  
+The **id attribute** identifies the element in the slide following the convention "articleX_zoneY" where X is the slide id (defined as an article tag in the DOM) and Y is the zone number which identifies the zone (and hence the element) inside the slide.  
 Notice that the article id is unrelated with the position of the slide, and the zone id is also unrelated with the position of the zone in the template.  
 This conventions also can be used to uniquely identify a slide in the backend by the convention "presentationId_articleX".  
 
