@@ -8,7 +8,7 @@ There are different types of slides, each of them has its own definition.
 The most basic slide is the standard slide.    
 **A standard slide is defined by an identifier, a template and a set of zones, each of them contains only one element**.  
 A zone an its contained element are uniquely related, hence we can refers both the element or the zone which contains it.  
-The other types of slide (Flashcard, Virtual Tour) consists in a set of particular attributes and a set of standard slides, referred as subslides.  
+The other types of slide (Flashcard, Virtual Tour) consists in a list of particular attributes and a set of standard slides, referred as subslides.  
 
 ### Generic element  
 Any slide element has the following mandatory fields:
