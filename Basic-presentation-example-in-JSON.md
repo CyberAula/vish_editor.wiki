@@ -7,8 +7,9 @@ There are different types of slides, each of them has its own definition.
 The most basic slide is the _standard slide_.    
 > "A standard slide is defined by an identifier, a template and a set of zones, each of them contains only one element."  
 
-A zone an its contained element are uniquely related, hence we can refers both the element or the zone which contains it.  
-The other types of slide ( _Flashcard_, _Virtual Tour_ ), which are referred as _slideset_ or _non-standard slides_, consists in a list of particular attributes and a set of standard slides, referred as subslides.  
+The template defines the zones or areas of the slide: their type, position and quantity.  
+As a zone contains only one element, a zone an its contained element are uniquely related, hence we can refers likewise to the element or the zone which contains it.  
+The other types of slide ( _Flashcard_, _Virtual Tour_ ), which are referred as _slidesets_ or _non-standard slides_, have in common that all of them consists in a list of particular attributes and a set of standard slides, referred as subslides.  
 
 ```javascript
 var basic_samples = {
