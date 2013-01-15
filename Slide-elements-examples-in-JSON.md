@@ -3,7 +3,7 @@ However, there is a great diversity of contents that can be inserted in a presen
 In this document, we collect and explain some of the elements that can be included in a slide.  
 
 ### Generic element  
-Any slide element has the following fields:
+Any slide element has the following mandatory fields:
 ```javascript
 {
 	"id":"article1_zone3",
