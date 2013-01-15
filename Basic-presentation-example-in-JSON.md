@@ -5,11 +5,12 @@ This document presents the basic structure of a Vish Editor Presentation in JSON
 
 There are different types of slides, each of them has its own definition.  
 The most basic slide is the _standard slide_.    
-> "A standard slide is defined by an identifier, a template and a set of zones, each of them contains only one element."  
+> "A standard slide is defined by a template and a set of zones, each of them contains only one element."  
 
 The template defines the zones or areas of the slide: their type, position and quantity.  
 As a zone contains only one element, a zone an its contained element are uniquely related, hence we can refers likewise to the element or the zone which contains it.  
-The other types of slide ( _Flashcard_, _Virtual Tour_ ), which are referred as _slidesets_ or _non-standard slides_, have in common that all of them consists in a list of particular attributes and a set of standard slides, referred as subslides.  
+The other types of slide ( _Flashcard_, _Virtual Tour_ ), which are referred as _slidesets_ or _non-standard slides_, which have in common that all of them consists in a list of particular attributes and a set of standard slides, referred as subslides.  
+By default, the term "slide" will refers to the _standard slides_ , specifying specifying when it refers to a non-standard slide.  
 
 ```javascript
 var basic_samples = {
