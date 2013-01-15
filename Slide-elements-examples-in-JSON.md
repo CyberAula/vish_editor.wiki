@@ -12,11 +12,11 @@ Any slide element has the following mandatory fields:
         [...]
 }
 ```
-The **id param** identifies the element in the slide following the convention "articleX_zoneY" where X is the article id and Y is the zone number which identifies the zone inside the template.  
+The **id attribute** identifies the element in the slide following the convention "articleX_zoneY" where X is the article id and Y is the zone number which identifies the zone inside the template.  
 Notice that the article id is unrelated with the position of the slide.  
 This conventions also can be used to uniquely identify a slide in the backend by the convention "presentationId_articleX".  
 
-The **type param** defines the type of the element in order to allow Vish Editor to give it a special treatment. Actually, Vish Editor supports the following type param values: 
+The **type attribute** defines the type of the element in order to allow Vish Editor to give it a special treatment. Actually, Vish Editor supports the following type param values: 
 * text  
 * image  
 * video (for HTML5 videos)  
@@ -25,8 +25,10 @@ The **type param** defines the type of the element in order to allow Vish Editor
 
 One or more examples of each of them are explained in this document.   
 
-Finally, the **areaid param** defines the area of the template which will contains the element.  
+Finally, the **areaid attribute** defines the area of the template which will contains the element.  
 Diverse possible values are allowed in function of the template: "header", "subheader", "left", "center", "right", etc.  
+The rest of the fields needed to define a slide elements depends of the type attribute. 
+Examples of each of the different elements that can be used in a slide of a Vish Editor presentation are presented below.  
 
 ### Text  
 ```javascript
