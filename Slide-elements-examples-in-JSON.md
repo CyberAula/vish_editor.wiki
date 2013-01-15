@@ -2,7 +2,7 @@ A basic example of a Vish Editor presentation can be found [here](https://github
 However, there is a great diversity of contents that can be inserted in a presentation, each of which has its own definition in JSON.
 In this document, we collect and explain some of the elements that can be included in a slide.  
 
-### Generic elements  
+### Generic element  
 Any slide element has the following fields:
 ```javascript
 {
@@ -12,9 +12,18 @@ Any slide element has the following fields:
         [...]
 }
 ```
-The id param identifies the element in the slide following the convention "articleX_zoneY" where X is the article id and Y is the zone number which identifies the zone inside the template.  
+The **id param** identifies the element in the slide following the convention "articleX_zoneY" where X is the article id and Y is the zone number which identifies the zone inside the template.  
 Notice that the article id is unrelated with the position of the slide.  
 This conventions also can be used to uniquely identify a slide in the backend by the convention "presentationId_articleX".  
+The **type param** defines the type of the element in order to allow Vish Editor to give it a special treatment. Actually, Vish Editor supports the following type param values:  
+* text  
+* image  
+* video (for HTML5 videos)  
+* object
+* snapshot  
+One or more examples of each of them are explained in this document.  
+Finally, the **areaid param** defines the area of the template which will contains the element. 
+Some possible values are allows in function of the template: "header", "subheader", "left", "center", "right", etc.  
 
 ### Text  
 ```javascript
