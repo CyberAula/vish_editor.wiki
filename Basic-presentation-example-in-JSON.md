@@ -9,8 +9,9 @@ The most basic slide is the _standard slide_.
 
 The template defines the zones or areas of the slide: their type, position and quantity.  
 As a zone contains only one element, a zone an its contained element are uniquely related, hence we can refers likewise to the element or the zone which contains it.  
-The other types of slide ( _Flashcard_, _Virtual Tour_ ), which are referred as _slidesets_ or _non-standard slides_, which have in common that all of them consists in a list of particular attributes and a set of standard slides, referred as subslides.  
-By default, the term "slide" will refers to the _standard slides_ , specifying specifying when it refers to a non-standard slide.  
+The other types of slide ( _Flashcard_, _Virtual Tour_ ), which are referred as _slidesets_ or _non-standard slides_, have in common that all of them consists in a list of particular attributes and a set of standard slides, referred as subslides.  
+By default, the term "slide" will refers to a _standard slide_ , specifying explicitly when it refers to a non-standard slide.  
+The specification of the different elements that can be included in a slide can be found [here](https://github.com/ging/vish_editor/wiki/Slide-elements-examples-in-JSON) as well as some examples of their definitions in JSON.  
 
 ```javascript
 var basic_samples = {
