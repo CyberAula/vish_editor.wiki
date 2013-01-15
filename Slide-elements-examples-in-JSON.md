@@ -12,8 +12,8 @@ Any slide element has the following mandatory fields:
         [...]
 }
 ```
-The **id attribute** identifies the element in the slide following the convention "articleX_zoneY" where X is the slide id (defined as an article tag in the DOM) and Y is the zone number which identifies the zone (and hence the element) inside the slide.  
-Notice that the article id is unrelated with the position of the slide, and the zone id is also unrelated with the position of the zone in the template.  
+The **id attribute** identifies the element in the slide following the convention "articleX_zoneY" where X is the slide id (defined as an article tag in the DOM) and Y is the element id which identifies the element (and hence the zone) inside the slide.  
+Notice that the article id is unrelated with the position of the slide, and the element id is also unrelated with the position of the zone in the template.  
 This conventions also can be used to uniquely identify a slide in the backend by the convention "presentationId_articleX".  
 
 The **type attribute** defines the type of the element in order to allow Vish Editor to give it a special treatment. Actually, Vish Editor supports the following type param values: 
@@ -25,9 +25,9 @@ The **type attribute** defines the type of the element in order to allow Vish Ed
 
 One or more examples of each of them are explained in this document.   
 
-Finally, the **areaid attribute** defines the area of the template which will contains the zone and hence the element.
-Notice that the zone id param indicated in "zoneY", which also uniquely identifies a zone in a slide, is unrelated with the position of the zone in the template while the area id attribute stablish a link between an element (and hence the zone which contains it) and the area of the template that will contains the element.  
-So, if we want to access to a specific area in a slide we must use the areaid attribute, but if we want to access a specific zone or element we must use the zoneId param.  
+Finally, the **areaid attribute** defines the zone or area in the template which will contains the element.
+Notice that the element id param indicated in "zoneY", which also uniquely identifies a element inside of a slide, is unrelated with the zone while the area id attribute stablish a link between an element and its area (or zone).  
+So, if we want to access to a specific area in a slide we must use the areaid attribute, but if we want to access a specific element (regardless of the area) we must use the zoneId param.  
 Also, we can know the area where a element is contained by reading the areaid attribute.  
 Diverse possible values for the areaid attribute are allowed in function of the template: "header", "subheader", "left", "center", "right", etc.  
 
