@@ -138,6 +138,10 @@ Another example of how generic objects can be use to insert a flash file.
 ```
 
 ### Web Snapshot  
+We define a Web Snapshot has a website fragment.  
+Its like a website, but it has a fixed position and it hasn't scroll bars.  
+It can be use to included a specific element of a website (like a 3D Object) without embed the full page.  
+Also, removing scroll bars, seems like any other element inserted by its source achieving a greater sense of integration.  
 
 ```javascript
 {
@@ -151,3 +155,4 @@ Another example of how generic objects can be use to insert a flash file.
 	"scrollLeft":"202"
 }
 ```
+The Web Snapshot definition is like the website definition, but adding the scroll bars position information in order to fix it.  
