@@ -19,7 +19,8 @@ Notice that a basic example of a full presentation in JSON can be found [here](h
 And also take into account that the specification of the different elements that can be included in a slide can be found [here](https://github.com/ging/vish_editor/wiki/Slide-elements-examples-in-JSON) as well as some examples of their definitions in JSON.  
 
 1. [Basic presentation example in JSON](https://github.com/ging/vish_editor/wiki/Basic-presentation-example-in-JSON)  
-2. [Flashcard example in JSON](https://github.com/ging/vish_editor/wiki/Flashcard-example-in-JSON)  
-3. [Slide elements examples in JSON](https://github.com/ging/vish_editor/wiki/Slide-elements-examples-in-JSON)  
+2. [Slide elements examples in JSON](https://github.com/ging/vish_editor/wiki/Slide-elements-examples-in-JSON)  
+3. [Flashcard example in JSON](https://github.com/ging/vish_editor/wiki/Flashcard-example-in-JSON)  
+
 
 Coming soon...
