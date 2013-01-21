@@ -1,8 +1,7 @@
-&nbsp;  
-
 Welcome to Vish Editor official documentation.  
 
-**Vish Editor is a HTML5 application to create web presentations in a simple and friendly way.  **  
+> Vish Editor is a HTML5 application to create web presentations in a simple and friendly way.  
+ 
 Vish Editor is opensource, and is provided as a lightweight JavaScript library and a set of HTML and CSS files.  
 The presentations created by Vish Editor can integrate any type of content: text, images, video, websites, flash, PDFs and many more. This presentations can be viewed from any device (desktops, tablets and mobile phones) which has a HTML5 compliant browser.  
 Vish Editor can work as a fully client application, but some functionalities (like file uploads) requires a server backend. Anyway, Vish Editor is not tied to any backend technology, a basic Node.js backend is also provided with this project. Furthermore, exists other server-backends which are working with Vish Editor such as the following.    
