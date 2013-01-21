@@ -1,3 +1,4 @@
+&nbsp;  
 This document presents the structure of the different data provided by the API of the [Virtual Science Hub] (https://github.com/ging/vish) platform.  
 
 1. [VISH API: Image list example in json](https://github.com/ging/vish_editor/wiki/VISH-API:-Image-list-example-in-json)  
