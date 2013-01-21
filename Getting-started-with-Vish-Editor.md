@@ -25,5 +25,6 @@ The following sections explains different aspects of Vish Editor Development:
 1. [Introduction to Vish Editor Presentations structure](https://github.com/ging/vish_editor/wiki/Introduction-to-Vish-Editor-Presentations-structure)  
 2. [How to Install Vish Editor Standalone on Ubuntu] (https://github.com/ging/vish_editor/wiki/How-to-Install-Vish-Editor-Standalone-on-Ubuntu)  
 3. [VISH API](https://github.com/ging/vish_editor/wiki/VISH-API)  
-
+4. [Vish Editor Messenger](https://github.com/ging/vish_editor/wiki/Vish-Editor-Messenger)  
+  
 &nbsp;    
