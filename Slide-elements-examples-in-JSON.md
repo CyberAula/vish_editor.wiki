@@ -1,5 +1,5 @@
-A basic example of a Vish Editor presentation can be found [here](https://github.com/ging/vish_editor/wiki/Basic-presentation-example-in-JSON), it shows the basic JSON structure of a presentation and its slides.
-However, there is a great diversity of contents that can be inserted in a presentation, each of which has its own definition in JSON.
+A introduction to Vish Editor Presentations structure can be found [here](https://github.com/ging/vish_editor/wiki/Introduction-to-Vish-Editor-Presentations-structure), and a basic example of a Vish Editor presentation can be found [here](https://github.com/ging/vish_editor/wiki/Basic-presentation-example-in-JSON), it shows the basic JSON structure of a presentation and its slides.  
+However, there is a great diversity of contents that can be inserted in a presentation, each of which has its own definition in JSON.  
 In this document, we collect and explain some of the elements that can be included in a slide.  
  
 ### Generic element  
