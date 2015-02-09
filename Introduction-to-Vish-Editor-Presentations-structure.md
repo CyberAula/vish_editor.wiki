@@ -1,7 +1,7 @@
 &nbsp;  
-This document presents the basic structure of a Vish Editor Presentation in JSON introducing the fundamentals definitions and elements.  
+This document presents the basic structure of a ViSH Editor Presentation in JSON introducing the fundamentals definitions and elements.  
 
-> "A Vish Editor presentation is defined by a set of slides and metadata."
+> "A ViSH Editor presentation is defined by a set of slides and metadata."
 
 There are different types of slides, each of them has its own definition.  
 The most basic slide is the _standard slide_.    
@@ -14,7 +14,7 @@ The other types of slide ( _Flashcard_, _Virtual Tour_ ), which are referred as 
 This types of slide will be explained later in their corresponding sections.  
 By default and from now on, the term "slide" will refers to a _standard slide_ , specifying explicitly when it refers to a non-standard slide.  
   
-The following sections provide more information in order to  get a deeper understanding of the Vish Editor Presentations structure.  
+The following sections provide more information in order to  get a deeper understanding of the ViSH Editor Presentations structure.  
 Notice that a basic example of a full presentation in JSON can be found [here](https://github.com/ging/vish_editor/wiki/Basic-presentation-example-in-JSON).  
 And also take into account that the specification of the different elements that can be included in a slide can be found [here](https://github.com/ging/vish_editor/wiki/Slide-elements-examples-in-JSON) as well as some examples of their definitions in JSON.  
 
