@@ -1,1 +1,2 @@
 * [How to Install ViSH Editor](https://github.com/ging/vish_editor/wiki/ViSH-Editor-Installation)
+* [Introduction to ViSH Editor Presentations structure](https://github.com/ging/vish_editor/wiki/Introduction-to-Vish-Editor-Presentations-structure)
