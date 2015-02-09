@@ -1,4 +1,5 @@
-&nbsp;  
+# Introduction to ViSH Editor Presentations structure  
+
 This document presents the basic structure of a ViSH Editor Presentation in JSON introducing the fundamentals definitions and elements.  
 
 > "A ViSH Editor presentation is defined by a set of slides and metadata."
@@ -22,4 +23,3 @@ And also take into account that the specification of the different elements that
 2. Presentation Metadata
 3. [Slide elements examples in JSON](https://github.com/ging/vish_editor/wiki/Slide-elements-examples-in-JSON)  
 4. [Flashcard example in JSON](https://github.com/ging/vish_editor/wiki/Flashcard-example-in-JSON)  
-
