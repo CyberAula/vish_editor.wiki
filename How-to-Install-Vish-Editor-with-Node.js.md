@@ -99,5 +99,3 @@ data:        uid   command              script   forever  pid   logfile   uptime
 data:    [0] atUK  /usr/local/bin/node  app.js   8201     8203  *.log     0:0:0:2.846 
 ```
   
-
-Coming soon...
