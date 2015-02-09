@@ -1,2 +1,1 @@
-* [[Getting started with Vish Editor]]
-* [[How to Install Vish Editor Standalone on Ubuntu]]  
+* [How to Install ViSH Editor](https://github.com/ging/vish_editor/wiki/ViSH-Editor-Installation)
