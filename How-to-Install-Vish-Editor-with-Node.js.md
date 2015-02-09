@@ -1,5 +1,19 @@
+### WARNING (This implementation is deprecated)
+
+The Node.js server side implementation of ViSH Editor is currently **deprecated**. That implies that it will not properly work with the latest version of ViSH Editor.
+The source code (both client and server side) is available on the 'oldNode' branch: http://github.com/ging/vish_editor/tree/oldNode .  
+The installation instructions of this branch are provided below.  
+
+
+
+&nbsp;  
+
+
+
+# How to Install ViSH Editor with Node.js
+
 ### Install Node.js
-To work with Vish Editor Standalone you will need Node.js v0.8 or higher.
+To work with ViSH Editor with Node.js server side you will need to install Node.js v0.8 or higher.
 
 ```bash
 git clone https://github.com/joyent/node
@@ -30,9 +44,9 @@ MongoDB shell version: 1.2.2
 ```
   
 
-## Setting up Vish Editor
+## Setting up ViSH Editor
 
-###Clone Vish Editor repository:
+###Clone ViSH Editor repository:
 ```bash
 git clone git@github.com:ging/vish_editor.git
 ```
@@ -58,7 +72,7 @@ mkdir data
 ```
   
 
-##Run Vish Editor
+##Run ViSH Editor
 
 Init database server
 ```bash
