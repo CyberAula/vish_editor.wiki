@@ -12,6 +12,8 @@ The installation instructions of this branch are provided below.
 
 # How to Install ViSH Editor with Node.js
 
+This guide supposes that you have Ubuntu 12.04 properly installed and internet connection.  
+
 ### Install Node.js
 To work with ViSH Editor with Node.js server side you will need to install Node.js v0.8 or higher.
 
