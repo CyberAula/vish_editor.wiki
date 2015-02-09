@@ -1,4 +1,4 @@
-# Use Vish Editor with Apache
+# Use ViSH Editor with Apache
 
 Go to your workspace and clone the ViSH Editor repository:
 
