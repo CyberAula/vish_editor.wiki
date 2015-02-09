@@ -37,9 +37,6 @@ Go to your workspace folder and execute the following command to clone the ViSH 
 git clone git@github.com:ging/vish_editor.git
 ```  
 
-&nbsp; 
-
-
 Then, copy the /configuration/configuration_example.js file to /configuration/configuration.js and fill all the configuration values.  
 
 ```bash
