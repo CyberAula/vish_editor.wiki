@@ -10,7 +10,8 @@
 ## <a name="requirements">Previous requirements</a>
 
 * A computer with:
-  * **Ubuntu 14.04**  
+  * **Ubuntu 14.04**
+  * Apache  
   * Internet connection  
 
 Install **git**:  
