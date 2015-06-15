@@ -13,6 +13,8 @@ The following table lists all the available methods:
 
 | Key           | Description |
 |:-------------:|:-------------|
+| init(options)  | Init the API and connect to the ViSH Editor application (see examples for details). |
+| isConnected | Returns 'true' if the web application is connected with ViSH Editor. |
 | registerCallback("eventName",function)  | Register a listener/function for a specific event. Available events are listed in the [VISH.IframeAPI.js](https://github.com/ging/vish_editor/blob/master/js/VISH.IframeAPI.js) file in the _VISH.Constant.Event_ object. |
 | unregisterCallback("eventName") | Unregister a listener for an event. |
 | sendMessage(iframeMessage,iframeId) | Send a message using the API. |
