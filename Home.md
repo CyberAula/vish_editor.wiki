@@ -2,5 +2,6 @@
 * [Introduction to ViSH Editor Presentations structure](https://github.com/ging/vish_editor/wiki/Introduction-to-Vish-Editor-Presentations-structure)
 * [ViSH Editor Testing](https://github.com/ging/vish_editor/wiki/ViSH-Editor-Testing)
 * [ViSH Editor API](https://github.com/ging/vish_editor/wiki/ViSH-Editor-API)
+* [ViSH Editor API for Web Applications](https://github.com/ging/vish_editor/wiki/ViSH-Editor-API-for-Web-Applications)
 * [ViSH Editor Messenger](https://github.com/ging/vish_editor/wiki/Vish-Editor-Messenger)
 * [Related Projects](https://github.com/ging/vish_editor/wiki/Related-projects)
