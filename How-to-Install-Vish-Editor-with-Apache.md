@@ -47,13 +47,13 @@ cp /configuration/configuration_example.js /configuration/configuration.js
 
 
 ## <a name="apache">Configure Apache</a>
-
-Create a new file in /etc/apache2/sites-available and link it to sites-enabled.  
+Edit the file in /etc/apache2/sites-enabled (for example: /etc/apache2/sites-enabled/000-default.conf)
+If that file does not exists, create a symbolic link to sites-available:
 ```bash
-cd /etc/init.d/apache2/sites-enabled/
+cd /etc/apache2/sites-enabled/
 sudo ln -s ../sites-available/000-default.conf 000-default.conf
 ```
-Edit the file (for example: /etc/apache2/sites-enabled/default)
+
 In that file add the following lines, 
 replacing #{vish_editor_folder} with the absolute path of your document root, for example /home/user/vish_editor/
 
