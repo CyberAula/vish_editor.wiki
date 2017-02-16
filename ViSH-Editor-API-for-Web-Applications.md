@@ -29,4 +29,4 @@ The following table lists all the available methods:
 | enableTracker | Enable tracking. |
 
 
-An example of how to use the API is provided here: [https://github.com/ging/vish_editor/blob/master/examples/API/webapp.html](https://github.com/ging/vish_editor/blob/master/examples/API/webapp.html) .
+An example of how to use the API is provided here: [https://github.com/ging/vish_editor/blob/master/examples/WAPP_API/webapp.html](https://github.com/ging/vish_editor/blob/master/examples/WAPP_API/webapp.html) .
